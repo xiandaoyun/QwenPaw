@@ -1,0 +1,4 @@
+前端新建企业空间，放在console\src\pages固定的目录cspace下
+每次前端修改必须升放到根目录下的change.md
+cspace的组件不能直接引用原系统的组件，如果有需要，则复制一份到cspace 下，方便后期进行修改。
+cspace所有文件引用路路径必须为@开头
